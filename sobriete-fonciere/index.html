@@ -52,10 +52,20 @@
     .speaker-org { color:var(--lavande); }
     .speaker-topic { font-size:.88rem; margin-top:12px; color:var(--texte-doux); }
     .resource-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:9px; }
-    .resource-button, .resource-summary summary { font:inherit; color:var(--blanc); display:flex; gap:7px; align-items:center; justify-content:center; text-align:center; width:100%; min-height:52px; border:1px solid rgba(255,255,255,.65); background:var(--bordeaux); padding:9px 10px; border-radius:100px; text-decoration:none; line-height:1.25; font-size:.87rem; transition:background-color .2s ease,color .2s ease,border-color .2s ease; }
-    .resource-button span, .resource-summary summary span { font-size:1.12rem; }
-    .resource-button small, .resource-summary summary small { font-size:.64rem; color:var(--texte-doux); font-weight:400; }
+    .resource-button, .resource-summary summary, .resource-audio summary { font:inherit; color:var(--blanc); display:flex; gap:7px; align-items:center; justify-content:center; text-align:center; width:100%; min-height:52px; border:1px solid rgba(255,255,255,.65); background:var(--bordeaux); padding:9px 10px; border-radius:100px; text-decoration:none; line-height:1.25; font-size:.87rem; transition:background-color .2s ease,color .2s ease,border-color .2s ease; }
+    .resource-button span, .resource-summary summary span, .resource-audio summary span { font-size:1.12rem; }
+    .resource-button small, .resource-summary summary small, .resource-audio summary small { font-size:.64rem; color:var(--texte-doux); font-weight:400; }
     .resource-button:disabled { opacity:1; cursor:not-allowed; } .resource-button:hover, .resource-button:focus-visible { background:var(--ivoire); color:var(--bordeaux); border-color:var(--ivoire); } .resource-button:hover small, .resource-button:focus-visible small { color:#734b56; }
+    .resource-audio { position:relative; }
+    .resource-audio summary { cursor:pointer; list-style:none; user-select:none; }
+    .resource-audio summary::-webkit-details-marker { display:none; }
+    .resource-audio summary:hover, .resource-audio summary:focus-visible { background:var(--ivoire); color:var(--bordeaux); border-color:var(--ivoire); }
+    .resource-audio summary:hover small, .resource-audio summary:focus-visible small { color:#734b56; }
+    .resource-audio[open] { grid-column:1 / -1; }
+    .resource-audio[open] summary { max-width:50%; margin-left:0; }
+    .audio-content { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:14px 0 0; border-top:1px solid var(--trait); padding-top:16px; }
+    .audio-content audio { display:block; min-width:220px; width:100%; max-width:100%; }
+    .audio-download { color:var(--ivoire); font-size:.85rem; text-decoration:underline; text-underline-offset:3px; }
     .resource-summary { position:relative; }
     .resource-summary summary { cursor:pointer; list-style:none; user-select:none; background:var(--rose); color:var(--blanc); border-color:var(--rose); font-weight:700; }
     .resource-summary summary::-webkit-details-marker { display:none; }
@@ -95,7 +105,7 @@
     <div class="speaker-identity"><h4>Caroline TAFANI</h4><p class="speaker-role">Enseignante-chercheuse</p><p class="speaker-org">LISA</p><p class="speaker-topic">La planification alimentaire au service d’un aménagement durable des territoires</p></div>
   </div>
   <div class="resource-grid" aria-label="Ressources de l’intervention de Caroline TAFANI">
-    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <details class="resource-audio"><summary title="Écouter l’intervention de Caroline TAFANI"><span aria-hidden="true">♫</span> Audio <small>Écouter</small></summary><div class="audio-content"><audio controls preload="none" src="audios/journee_2/01_caroline_tafani.mp3" aria-label="Intervention audio de Caroline TAFANI">Votre navigateur ne prend pas en charge la lecture audio.</audio><a class="audio-download" href="audios/journee_2/01_caroline_tafani.mp3" download>Télécharger le MP3</a></div></details>
     <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
     <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
     <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
@@ -107,7 +117,7 @@
     <div class="speaker-identity"><h4>Stéphanie MAURIZI</h4><p class="speaker-role">Directrice du pôle Aménagement</p><p class="speaker-org">CAPA</p></div>
   </div>
   <div class="resource-grid" aria-label="Ressources de l’intervention de Stéphanie MAURIZI">
-    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <details class="resource-audio"><summary title="Écouter l’intervention de Stéphanie MAURIZI"><span aria-hidden="true">♫</span> Audio <small>Écouter</small></summary><div class="audio-content"><audio controls preload="none" src="audios/journee_2/02_stephanie_maurizi.mp3" aria-label="Intervention audio de Stéphanie MAURIZI">Votre navigateur ne prend pas en charge la lecture audio.</audio><a class="audio-download" href="audios/journee_2/02_stephanie_maurizi.mp3" download>Télécharger le MP3</a></div></details>
     <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
     <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
     <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
@@ -119,7 +129,7 @@
     <div class="speaker-identity"><h4>Charlotte MUCIG</h4><p class="speaker-role">Mission Coordination</p><p class="speaker-org">Direction interrégionale de la mer Méditerranée</p></div>
   </div>
   <div class="resource-grid" aria-label="Ressources de l’intervention de Charlotte MUCIG">
-    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <details class="resource-audio"><summary title="Écouter l’intervention de Charlotte MUCIG"><span aria-hidden="true">♫</span> Audio <small>Écouter</small></summary><div class="audio-content"><audio controls preload="none" src="audios/journee_2/03_charlotte_mucig.mp3" aria-label="Intervention audio de Charlotte MUCIG">Votre navigateur ne prend pas en charge la lecture audio.</audio><a class="audio-download" href="audios/journee_2/03_charlotte_mucig.mp3" download>Télécharger le MP3</a></div></details>
     <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
     <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
     <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
@@ -131,7 +141,7 @@
     <div class="speaker-identity"><h4>François CASABIANCA</h4><p class="speaker-role">Fonction à confirmer</p><p class="speaker-org">CESEC de Corse</p></div>
   </div>
   <div class="resource-grid" aria-label="Ressources de l’intervention de François CASABIANCA">
-    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <details class="resource-audio"><summary title="Écouter l’intervention de François CASABIANCA"><span aria-hidden="true">♫</span> Audio <small>Écouter</small></summary><div class="audio-content"><audio controls preload="none" src="audios/journee_2/04_francois_casabianca.mp3" aria-label="Intervention audio de François CASABIANCA">Votre navigateur ne prend pas en charge la lecture audio.</audio><a class="audio-download" href="audios/journee_2/04_francois_casabianca.mp3" download>Télécharger le MP3</a></div></details>
     <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
     <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
     <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
@@ -143,7 +153,7 @@
     <div class="speaker-identity"><h4>Christophe LE GARIGNON</h4><p class="speaker-role">Fonction à confirmer</p><p class="speaker-org">DRAAF Corse / SRFD</p></div>
   </div>
   <div class="resource-grid" aria-label="Ressources de l’intervention de Christophe LE GARIGNON">
-    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <details class="resource-audio"><summary title="Écouter l’intervention de Christophe LE GARIGNON"><span aria-hidden="true">♫</span> Audio <small>Écouter</small></summary><div class="audio-content"><audio controls preload="none" src="audios/journee_2/05_christophe_le_garignon.mp3" aria-label="Intervention audio de Christophe LE GARIGNON">Votre navigateur ne prend pas en charge la lecture audio.</audio><a class="audio-download" href="audios/journee_2/05_christophe_le_garignon.mp3" download>Télécharger le MP3</a></div></details>
     <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
     <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
     <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
@@ -151,18 +161,18 @@
 </article>
 <article class="speaker-card">
   <div class="speaker-top">
-    <div class="monogram" aria-hidden="true">PB</div>
-    <div class="speaker-identity"><h4>Pierre-François BELLINI</h4><p class="speaker-role">Maire de Carbuccia et président des AFP de Corse</p><p class="speaker-org">Commune de Carbuccia / AFP de Corse</p></div>
+    <div class="monogram" aria-hidden="true">MS</div>
+    <div class="speaker-identity"><h4>Melissa SILVANI</h4><p class="speaker-role">Animatrice foncière pastorale</p><p class="speaker-org">Organisme de rattachement à confirmer</p></div>
   </div>
-  <div class="resource-grid" aria-label="Ressources de l’intervention de Pierre-François BELLINI">
-    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+  <div class="resource-grid" aria-label="Ressources de l’intervention de Melissa SILVANI">
+    <details class="resource-audio"><summary title="Écouter l’intervention de Melissa SILVANI"><span aria-hidden="true">♫</span> Audio <small>Écouter</small></summary><div class="audio-content"><audio controls preload="none" src="audios/journee_2/06_melissa_silvani.mp3" aria-label="Intervention audio de Melissa SILVANI">Votre navigateur ne prend pas en charge la lecture audio.</audio><a class="audio-download" href="audios/journee_2/06_melissa_silvani.mp3" download>Télécharger le MP3</a></div></details>
     <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
     <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
     <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
   </div>
 </article></div></section>
       </section>
-      <aside class="note"><strong>Version de travail.</strong> Le programme et les intervenants sont renseignés. Les boutons audio, présentation et vidéo seront activés lorsque les fichiers ou liens correspondants auront été reçus et vérifiés. Les résumés de 300 mots seront rédigés exclusivement à partir des interventions enregistrées.</aside>
+      <aside class="note"><strong>Version de travail.</strong> Les audios des six interventions sont disponibles. Melissa SILVANI remplace Pierre-François BELLINI, initialement annoncé au programme. Les présentations et vidéos restent à fournir, et les résumés seront rédigés après vérification des enregistrements.</aside>
     </div>
   </main>
   <footer><div class="wrap"><span>Tables rondes de la sobriété foncière en Corse · Novembre 2026</span><span>Maquette documentaire — Journée 2</span></div></footer>
