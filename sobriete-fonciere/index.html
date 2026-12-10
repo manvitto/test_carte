@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tables rondes de la sobriété foncière en Corse : programme, intervenants et ressources documentaires.">
+  <title>Tables rondes de la sobriété foncière en Corse · Journée 2</title>
+  <style>
+    :root { --bordeaux:#49071A; --bordeaux-clair:#62162a; --ivoire:#f7f5e7; --blanc:#fff; --lavande:#c9bbd5; --trait:rgba(255,255,255,.32); --texte-doux:rgba(255,255,255,.78); }
+    *, *::before, *::after { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--blanc); background:var(--bordeaux); font:16px/1.6 "Aptos", "Segoe UI", Arial, sans-serif; }
+    a { color:inherit; }
+    a:focus-visible, summary:focus-visible, button:focus-visible { outline:3px solid var(--ivoire); outline-offset:4px; }
+    .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+    .site-head { border-bottom:1px solid var(--trait); }
+    .site-head .wrap { display:flex; align-items:center; justify-content:space-between; gap:20px; padding-top:18px; padding-bottom:18px; }
+    .site-brand { color:var(--ivoire); letter-spacing:.12em; font-weight:700; font-size:.8rem; text-decoration:none; text-transform:uppercase; }
+    .return { font-size:.88rem; text-decoration:none; color:var(--texte-doux); border-bottom:1px solid transparent; }
+    .return:hover { border-color:currentColor; color:#fff; }
+    .hero { text-align:center; padding:84px 0 42px; }
+    .eyebrow { color:var(--lavande); text-transform:uppercase; font-weight:700; letter-spacing:.21em; font-size:.77rem; margin:0 0 17px; }
+    h1 { font-family:Georgia, "Times New Roman",serif; font-size:clamp(2rem,4.7vw,4.1rem); line-height:1.13; font-weight:400; max-width:980px; margin:0 auto 20px; letter-spacing:-.03em; }
+    .hero p.lead { font-size:1.08rem; margin:0 auto; max-width:700px; color:var(--texte-doux); }
+    .journees { padding:18px 0 68px; }
+    .day-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .day-tile { min-height:148px; padding:20px; border:1px solid var(--trait); border-radius:17px; display:flex; flex-direction:column; gap:8px; text-decoration:none; background:rgba(255,255,255,.025); }
+    .day-tile .day-number { color:var(--lavande); letter-spacing:.12em; font-weight:700; text-transform:uppercase; font-size:.7rem; }
+    .day-tile strong { font-size:1rem; line-height:1.3; }
+    .day-tile small { color:var(--texte-doux); font-size:.76rem; margin-top:auto; }
+    .day-tile.current { color:var(--bordeaux); background:var(--ivoire); border-color:var(--ivoire); }
+    .day-tile.current .day-number, .day-tile.current small { color:#6b4351; }
+    .day-tile:not(.current) { opacity:.75; }
+    .day-tile.current:hover { transform:translateY(-2px); transition:transform .15s ease; }
+    .section-heading { border-top:1px solid var(--trait); padding:60px 0 36px; }
+    .kicker { font-weight:700; text-transform:uppercase; letter-spacing:.12em; color:var(--lavande); font-size:.75rem; }
+    h2 { font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.75rem,3.8vw,3rem); font-weight:400; line-height:1.2; margin:11px 0 15px; }
+    .section-heading .sub { max-width:860px; color:var(--texte-doux); margin:0; }
+    .schedule { display:flex; flex-wrap:wrap; gap:10px; margin:24px 0 0; }
+    .schedule span { border:1px solid var(--trait); border-radius:100px; padding:6px 13px; font-size:.86rem; }
+    h3 { font-family:Georgia,"Times New Roman",serif; font-size:1.7rem; font-weight:400; margin:0 0 12px; }
+    .session { margin-bottom:52px; }
+    .session-intro { max-width:850px; margin:0 0 25px; color:var(--texte-doux); }
+    .speakers { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+    .speaker-card { border:1px solid var(--trait); border-radius:20px; padding:24px; background:rgba(255,255,255,.045); }
+    .speaker-top { display:flex; align-items:flex-start; gap:17px; min-height:116px; margin-bottom:24px; }
+    .monogram { border:1px solid var(--trait); width:56px; height:56px; border-radius:14px; background:var(--bordeaux-clair); display:grid; place-items:center; color:var(--ivoire); flex:0 0 auto; font-family:Georgia,serif; font-size:1.14rem; letter-spacing:.05em; }
+    .speaker-identity { min-width:0; }
+    h4 { font-size:1.16rem; line-height:1.3; margin:2px 0 6px; font-weight:700; }
+    .speaker-role, .speaker-org, .speaker-topic { margin:2px 0; font-size:.9rem; }
+    .speaker-role { color:var(--ivoire); }
+    .speaker-org { color:var(--lavande); }
+    .speaker-topic { font-size:.88rem; margin-top:12px; color:var(--texte-doux); }
+    .resource-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:9px; }
+    .resource-button, .resource-summary summary { font:inherit; color:var(--blanc); display:flex; gap:7px; align-items:center; justify-content:center; text-align:center; width:100%; min-height:52px; border:1px solid rgba(255,255,255,.65); background:transparent; padding:9px 10px; border-radius:100px; text-decoration:none; line-height:1.25; font-size:.87rem; }
+    .resource-button span, .resource-summary summary span { font-size:1.12rem; }
+    .resource-button small, .resource-summary summary small { font-size:.64rem; color:var(--texte-doux); font-weight:400; }
+    .resource-button:disabled { opacity:.47; cursor:not-allowed; }
+    .resource-summary { position:relative; }
+    .resource-summary summary { cursor:pointer; list-style:none; user-select:none; background:var(--ivoire); color:var(--bordeaux); border-color:var(--ivoire); font-weight:700; }
+    .resource-summary summary::-webkit-details-marker { display:none; }
+    .resource-summary summary small { color:#734b56; }
+    .resource-summary summary:hover { background:#fff; }
+    .resource-summary[open] { grid-column:1 / -1; }
+    .resource-summary[open] summary { max-width:50%; margin-left:auto; }
+    .resource-summary p { margin:14px 0 0; border-top:1px solid var(--trait); padding-top:16px; font-size:.9rem; color:var(--texte-doux); }
+    .note { margin:20px 0 75px; padding:18px 22px; border-left:3px solid var(--lavande); background:rgba(255,255,255,.045); font-size:.9rem; color:var(--texte-doux); }
+    footer { border-top:1px solid var(--trait); padding:27px 0 45px; font-size:.79rem; color:var(--texte-doux); }
+    footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    @media (max-width:950px) { .day-grid { grid-template-columns:repeat(2,1fr); } .speakers { grid-template-columns:1fr; } }
+    @media (max-width:570px) { .hero { padding:53px 0 30px; } .wrap { padding:0 16px; } .site-head .wrap { padding-top:15px; padding-bottom:15px; } .day-grid { grid-template-columns:1fr 1fr; } .day-tile { padding:15px; min-height:155px; } .speaker-card { padding:18px; } .speaker-top { gap:12px; } .monogram { width:46px; height:46px; } .resource-grid { grid-template-columns:1fr 1fr; } .resource-button, .resource-summary summary { min-height:58px; flex-wrap:wrap; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .day-tile.current:hover { transform:none; } }
+  </style>
+</head>
+<body>
+  <header class="site-head"><div class="wrap"><a class="site-brand" href="#haut">Sobriété foncière · Corse</a><a class="return" href="../index.html">← Accueil du site</a></div></header>
+  <main id="haut">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="titre"><p class="eyebrow">Exposition et rencontres · Novembre 2026</p><h1 id="titre">Les tables rondes de la sobriété foncière en Corse</h1><p class="lead">Quatre rencontres pour comprendre les enjeux fonciers de l’île et retrouver les interventions et leurs ressources documentaires.</p></section>
+      <nav class="journees" aria-label="Programme des quatre tables rondes"><div class="day-grid">
+        <div class="day-tile"><span class="day-number">Journée 01 · 04 nov.</span><strong>Histoire et identité insulaire</strong><small>À documenter</small></div>
+        <a class="day-tile current" href="#journee2" aria-current="page"><span class="day-number">Journée 02 · 10 nov.</span><strong>Préserver les fonctions des sols</strong><small>Découvrir les intervenants ↓</small></a>
+        <div class="day-tile"><span class="day-number">Journée 03 · 16 nov.</span><strong>Étalement urbain et cultures locales</strong><small>À documenter</small></div>
+        <div class="day-tile"><span class="day-number">Journée 04 · 23 nov.</span><strong>Planifier la consommation foncière</strong><small>À documenter</small></div>
+      </div></nav>
+      <section id="journee2" aria-labelledby="titre-j2">
+        <div class="section-heading">
+          <span class="kicker">Mardi 10 novembre 2026 · Université de Corse, Corte</span>
+          <h2 id="titre-j2">Aménager en ménageant les sols pour préserver leurs fonctions productives et environnementales</h2>
+          <p class="sub">Deuxième journée du cycle « Sobriété foncière en Corse ». La conférence introductive précède la table ronde animée par Isabelle DON IGNAZI.</p>
+          <div class="schedule"><span>14 h 00 – 14 h 20 · Conférence introductive</span><span>14 h 20 – 16 h 30 · Table ronde</span></div>
+        </div>
+        <section class="session" aria-labelledby="conf"><h3 id="conf">Conférence introductive</h3><p class="session-intro">La planification alimentaire au service d’un aménagement durable des territoires.</p><div class="speakers"><article class="speaker-card">
+  <div class="speaker-top">
+    <div class="monogram" aria-hidden="true">CT</div>
+    <div class="speaker-identity"><h4>Caroline TAFANI</h4><p class="speaker-role">Enseignante-chercheuse</p><p class="speaker-org">LISA</p><p class="speaker-topic">La planification alimentaire au service d’un aménagement durable des territoires</p></div>
+  </div>
+  <div class="resource-grid" aria-label="Ressources de l’intervention de Caroline TAFANI">
+    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
+    <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
+  </div>
+</article></div></section>
+        <section class="session" aria-labelledby="tableronde"><h3 id="tableronde">Les cinq intervenants de la table ronde</h3><p class="session-intro">Animation : Isabelle DON IGNAZI, journaliste. Les intitulés de fonction et organismes ci-dessous sont repris du programme ; les fonctions non indiquées sont signalées comme restant à confirmer.</p><div class="speakers"><article class="speaker-card">
+  <div class="speaker-top">
+    <div class="monogram" aria-hidden="true">SM</div>
+    <div class="speaker-identity"><h4>Stéphanie MAURIZI</h4><p class="speaker-role">Directrice du pôle Aménagement</p><p class="speaker-org">CAPA</p></div>
+  </div>
+  <div class="resource-grid" aria-label="Ressources de l’intervention de Stéphanie MAURIZI">
+    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
+    <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
+  </div>
+</article>
+<article class="speaker-card">
+  <div class="speaker-top">
+    <div class="monogram" aria-hidden="true">CM</div>
+    <div class="speaker-identity"><h4>Charlotte MUCIG</h4><p class="speaker-role">Mission Coordination</p><p class="speaker-org">Direction interrégionale de la mer Méditerranée</p></div>
+  </div>
+  <div class="resource-grid" aria-label="Ressources de l’intervention de Charlotte MUCIG">
+    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
+    <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
+  </div>
+</article>
+<article class="speaker-card">
+  <div class="speaker-top">
+    <div class="monogram" aria-hidden="true">FC</div>
+    <div class="speaker-identity"><h4>François CASABIANCA</h4><p class="speaker-role">Fonction à confirmer</p><p class="speaker-org">CESEC de Corse</p></div>
+  </div>
+  <div class="resource-grid" aria-label="Ressources de l’intervention de François CASABIANCA">
+    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
+    <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
+  </div>
+</article>
+<article class="speaker-card">
+  <div class="speaker-top">
+    <div class="monogram" aria-hidden="true">CL</div>
+    <div class="speaker-identity"><h4>Christophe LE GARIGNON</h4><p class="speaker-role">Fonction à confirmer</p><p class="speaker-org">DRAAF Corse / SRFD</p></div>
+  </div>
+  <div class="resource-grid" aria-label="Ressources de l’intervention de Christophe LE GARIGNON">
+    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
+    <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
+  </div>
+</article>
+<article class="speaker-card">
+  <div class="speaker-top">
+    <div class="monogram" aria-hidden="true">PB</div>
+    <div class="speaker-identity"><h4>Pierre-François BELLINI</h4><p class="speaker-role">Maire de Carbuccia et président des AFP de Corse</p><p class="speaker-org">Commune de Carbuccia / AFP de Corse</p></div>
+  </div>
+  <div class="resource-grid" aria-label="Ressources de l’intervention de Pierre-François BELLINI">
+    <button class="resource-button" type="button" disabled title="Audio non encore fourni"><span aria-hidden="true">♫</span> Audio <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Présentation non encore fournie"><span aria-hidden="true">▣</span> Présentation <small>à venir</small></button>
+    <button class="resource-button" type="button" disabled title="Vidéo non encore fournie"><span aria-hidden="true">▶</span> Vidéo <small>à venir</small></button>
+    <details class="resource-summary"><summary><span aria-hidden="true">≡</span> Résumé <small>300 mots</small></summary><p>Le résumé sera établi à partir de la transcription de cette intervention, puis relu et vérifié avant publication. Aucun propos n’est attribué à cette personne tant que l’enregistrement n’a pas été traité.</p></details>
+  </div>
+</article></div></section>
+      </section>
+      <aside class="note"><strong>Version de travail.</strong> Le programme et les intervenants sont renseignés. Les boutons audio, présentation et vidéo seront activés lorsque les fichiers ou liens correspondants auront été reçus et vérifiés. Les résumés de 300 mots seront rédigés exclusivement à partir des interventions enregistrées.</aside>
+    </div>
+  </main>
+  <footer><div class="wrap"><span>Tables rondes de la sobriété foncière en Corse · Novembre 2026</span><span>Maquette documentaire — Journée 2</span></div></footer>
+</body>
+</html>
